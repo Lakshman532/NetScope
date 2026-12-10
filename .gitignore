@@ -1,0 +1,23 @@
+# Build files
+build/
+
+# Executables
+*.exe
+*.dll
+
+# Object files
+*.o
+*.obj
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build.ninja
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
