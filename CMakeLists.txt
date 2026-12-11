@@ -1,3 +1,4 @@
+
 cmake_minimum_required(VERSION 3.20)
 
 project(NetScope
@@ -12,6 +13,11 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(netscope
     src/main.cpp
+    src/dns_resolver.cpp
+)
+
+target_include_directories(netscope PRIVATE
+    ${PROJECT_SOURCE_DIR}/include
 )
 
 if(WIN32)
