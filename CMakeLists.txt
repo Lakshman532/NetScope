@@ -14,6 +14,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 add_executable(netscope
     src/main.cpp
     src/dns_resolver.cpp
+    src/tcp_checker.cpp
 )
 
 target_include_directories(netscope PRIVATE
